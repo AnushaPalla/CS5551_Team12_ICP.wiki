@@ -24,6 +24,8 @@ State code and City Name.
 
 Displays Weather conditions and temperatures for five hours in a particular city as user requested.
 
+**Code Explanation**
+
 ![](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP-2/Documentation/styling.JPG)
 
 In the above code the basic styling part is done like background image ,colour, height, width and padding.
