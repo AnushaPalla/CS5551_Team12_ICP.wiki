@@ -22,16 +22,16 @@ Display calories weight and text to speech conversion
 
 # code explanation
 **styling -- Used Bootstrap for styling like the container, jumbotron and form-tag elements** 
-[styling](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/styling.JPG)
+![Styling](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/styling.JPG)
 
 **API fetching -- Used to fetch the json strings from the API**
-[Api fetching](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/nutritionix%20api.JPG)
+![API fetching](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/nutritionix%20api.JPG)
 
 **output screen-1**
-[Screen-1](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output1.JPG)
+![Screen-1](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output1.JPG)
 
 **output screen-2**
-[screen2](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output2.JPG)
+![Screen-2](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output2.JPG)
 
 **output-screen-3**
-[screen-3](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output3.JPG)
+![screen-3](https://github.com/AnushaPalla/CS5551_Team12_ICP/blob/master/ICP_3/Documentation/output3.JPG)
