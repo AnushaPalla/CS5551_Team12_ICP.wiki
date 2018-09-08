@@ -6,7 +6,7 @@ UMKC Email-ID : apgmc@mail.umkc.edu
 
 Team Number : 12
 
-ICP3 question: Display calories weight using nutritionix api and text to speech using watson api.
+ICP3 question: Display calories and  weight using Nutritionix api and text to speech using watson api.
 
 **Objective**
 
