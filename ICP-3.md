@@ -16,6 +16,8 @@ Display Calories and weight of particular item and convert the food item entered
 
 **Input**
  Enter the food item
+
 **output**
 Display calories weight and text to speech conversion
+
 
